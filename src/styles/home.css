@@ -1,0 +1,33 @@
+.hero {
+  padding: 80px 40px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+}
+
+.categories {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  padding: 40px;
+}
+
+.category-card {
+  width: 240px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #111;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.category-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.category-card h3 {
+  text-align: center;
+  padding: 15px;
+}
